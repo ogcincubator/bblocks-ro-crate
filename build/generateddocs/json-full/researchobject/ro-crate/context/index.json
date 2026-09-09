@@ -29,20 +29,24 @@
     }
   ],
   "dependsOn": [
-    "ogc.researchobject.ro-crate.bioschemas.formal-parameter",
-    "ogc.ogc-utils.prov",
-    "ogc.model.cross-domain.dcterms",
-    "ogc.model.cross-domain.pav",
-    "ogc.model.cross-domain.schema-org",
-    "ogc.model.cross-domain.iana-relations",
-    "ogc.model.cross-domain.pcdm",
-    "ogc.model.cross-domain.prof",
     "ogc.model.cross-domain.codemeta",
+    "ogc.researchobject.ro-crate.bioschemas.formal-parameter",
+    "ogc.model.cross-domain.pcdm",
+    "ogc.model.cross-domain.schema-org",
+    "ogc.model.cross-domain.prof",
     "ogc.researchobject.ro-crate.vocab.ro-terms",
     "ogc.model.cross-domain.geosparql",
-    "ogc.researchobject.ro-crate.bioschemas.computational-workflow"
+    "ogc.researchobject.ro-crate.bioschemas.computational-workflow",
+    "ogc.model.cross-domain.iana-relations",
+    "ogc.model.cross-domain.dcterms",
+    "ogc.ogc-utils.prov",
+    "ogc.model.cross-domain.pav"
   ],
-  "shaclShapes": {},
+  "shaclShapes": {
+    "ogc.model.cross-domain.prov": [
+      "https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl"
+    ]
+  },
   "ldContext": "https://ogcincubator.github.io/bblocks-ro-crate/build/annotated/researchobject/ro-crate/context/context.jsonld",
   "dateOfLastChange": "2026-08-12",
   "schema": {

@@ -10,7 +10,7 @@
       "title": "Validation report for ogc.researchobject.ro-crate.bioschemas.formal-parameter - Bioschemas FormalParameter",
       "bblockName": "Bioschemas FormalParameter",
       "bblockId": "ogc.researchobject.ro-crate.bioschemas.formal-parameter",
-      "generated": "2026-08-12T13:55:29.785593+00:00",
+      "generated": "2026-09-09T13:27:01.930504+00:00",
       "result": true,
       "items": [
         {
@@ -80,7 +80,7 @@
       "title": "Validation report for ogc.researchobject.ro-crate.vocab.ro-terms - RO-Crate terms vocabulary",
       "bblockName": "RO-Crate terms vocabulary",
       "bblockId": "ogc.researchobject.ro-crate.vocab.ro-terms",
-      "generated": "2026-08-12T13:55:29.791699+00:00",
+      "generated": "2026-09-09T13:27:01.934638+00:00",
       "result": true,
       "items": [],
       "globalErrors": {},
@@ -94,7 +94,7 @@
       "title": "Validation report for ogc.researchobject.ro-crate.bioschemas.computational-workflow - Bioschemas ComputationalWorkflow",
       "bblockName": "Bioschemas ComputationalWorkflow",
       "bblockId": "ogc.researchobject.ro-crate.bioschemas.computational-workflow",
-      "generated": "2026-08-12T13:55:29.843954+00:00",
+      "generated": "2026-09-09T13:27:01.976897+00:00",
       "result": true,
       "items": [
         {
@@ -164,7 +164,7 @@
       "title": "Validation report for ogc.researchobject.ro-crate.context - RO-Crate JSON-LD Context",
       "bblockName": "RO-Crate JSON-LD Context",
       "bblockId": "ogc.researchobject.ro-crate.context",
-      "generated": "2026-08-12T13:55:29.916025+00:00",
+      "generated": "2026-09-09T13:27:02.135976+00:00",
       "result": true,
       "items": [],
       "globalErrors": {},
