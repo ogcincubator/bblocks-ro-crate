@@ -24,8 +24,8 @@ identifier-prefix: ogc.researchobject.ro-crate.
 # List of imports ("default" is an alias for the main OGC Building Blocks Register)
 imports:
   - default
-  - https://ogcincubator.github.io/cross-domain-model
-  - https://ogcincubator.github.io/bblock-prov-schema
+  - '@ogc/cross-domain-model'
+  - '@ogc/prov-schema'
 
 # Whether to enable the (highly experimental) downcompiling of JSON schemas to an OpenAPI 3.0-compatible
 # version
