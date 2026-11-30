@@ -10,7 +10,7 @@
       "title": "Validation report for ogc.researchobject.ro-crate.bioschemas.formal-parameter - Bioschemas FormalParameter",
       "bblockName": "Bioschemas FormalParameter",
       "bblockId": "ogc.researchobject.ro-crate.bioschemas.formal-parameter",
-      "generated": "2026-09-16T22:14:46.451383+00:00",
+      "generated": "2026-11-30T12:03:10.000576+00:00",
       "result": true,
       "items": [
         {
@@ -24,6 +24,7 @@
             "language": "application/json"
           },
           "result": true,
+          "hasWarnings": false,
           "sections": [
             {
               "name": "FILES",
@@ -70,6 +71,7 @@
         }
       ],
       "globalErrors": {},
+      "hasWarnings": false,
       "counts": {
         "total": 1,
         "passed": 1,
@@ -80,10 +82,11 @@
       "title": "Validation report for ogc.researchobject.ro-crate.vocab.ro-terms - RO-Crate terms vocabulary",
       "bblockName": "RO-Crate terms vocabulary",
       "bblockId": "ogc.researchobject.ro-crate.vocab.ro-terms",
-      "generated": "2026-09-16T22:14:46.457379+00:00",
+      "generated": "2026-11-30T12:03:10.007395+00:00",
       "result": true,
       "items": [],
       "globalErrors": {},
+      "hasWarnings": false,
       "counts": {
         "total": 0,
         "passed": 0,
@@ -94,7 +97,7 @@
       "title": "Validation report for ogc.researchobject.ro-crate.bioschemas.computational-workflow - Bioschemas ComputationalWorkflow",
       "bblockName": "Bioschemas ComputationalWorkflow",
       "bblockId": "ogc.researchobject.ro-crate.bioschemas.computational-workflow",
-      "generated": "2026-09-16T22:14:46.508898+00:00",
+      "generated": "2026-11-30T12:03:10.097489+00:00",
       "result": true,
       "items": [
         {
@@ -108,6 +111,7 @@
             "language": "application/json"
           },
           "result": true,
+          "hasWarnings": false,
           "sections": [
             {
               "name": "FILES",
@@ -154,6 +158,7 @@
         }
       ],
       "globalErrors": {},
+      "hasWarnings": false,
       "counts": {
         "total": 1,
         "passed": 1,
@@ -164,10 +169,11 @@
       "title": "Validation report for ogc.researchobject.ro-crate.context - RO-Crate JSON-LD Context",
       "bblockName": "RO-Crate JSON-LD Context",
       "bblockId": "ogc.researchobject.ro-crate.context",
-      "generated": "2026-09-16T22:14:46.707614+00:00",
+      "generated": "2026-11-30T12:03:10.278403+00:00",
       "result": true,
       "items": [],
       "globalErrors": {},
+      "hasWarnings": false,
       "counts": {
         "total": 0,
         "passed": 0,

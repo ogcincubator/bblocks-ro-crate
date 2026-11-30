@@ -159,6 +159,11 @@ x-jsonld-prefixes:
   wf4ever: http://purl.org/ro/wf4ever#
   vann: http://purl.org/vocab/vann/
   geosparql: http://www.opengis.net/ont/geosparql#
+x-bblocks-metadata:
+  itemIdentifier: ogc.researchobject.ro-crate.context
+  register: https://ogcincubator.github.io/bblocks-ro-crate/build/register.json
+  version: 1.0.0
+  dateOfLastChange: '2026-08-12'
 
 ```
 
@@ -241,18 +246,22 @@ Links to the schema:
     "isSourceCodeOf": "https://codemeta.github.io/terms/isSourceCodeOf",
     "wasInfluencedBy": {
       "@context": {
-        "Collection": "prov:Collection",
-        "InstantaneousEvent": "prov:InstantaneousEvent",
-        "Organization": "prov:Organization",
-        "Person": "prov:Person",
-        "Quotation": "prov:Quotation",
-        "Role": "prov:Role",
-        "value": "prov:value",
-        "agent": {
-          "@id": "prov:agent",
+        "name": "rdfs:label",
+        "href": {
+          "@type": "@id",
+          "@id": "oa:hasTarget"
+        },
+        "rel": {
+          "@context": {
+            "@base": "http://www.iana.org/assignments/relation/"
+          },
+          "@id": "http://www.iana.org/assignments/relation",
           "@type": "@id"
         },
-        "name": "rdfs:label"
+        "type": "dct:type",
+        "hreflang": "dct:language",
+        "title": "rdfs:label",
+        "length": "dct:extent"
       },
       "@id": "prov:wasInfluencedBy",
       "@type": "@id"
@@ -261,27 +270,28 @@ Links to the schema:
       "@context": {
         "influencer": {
           "@context": {
-            "Collection": "prov:Collection",
-            "InstantaneousEvent": "prov:InstantaneousEvent",
-            "Organization": "prov:Organization",
-            "Person": "prov:Person",
-            "Quotation": "prov:Quotation",
-            "Role": "prov:Role",
-            "value": "prov:value",
-            "name": "rdfs:label"
+            "name": "rdfs:label",
+            "href": {
+              "@type": "@id",
+              "@id": "oa:hasTarget"
+            },
+            "rel": {
+              "@context": {
+                "@base": "http://www.iana.org/assignments/relation/"
+              },
+              "@id": "http://www.iana.org/assignments/relation",
+              "@type": "@id"
+            },
+            "type": "dct:type",
+            "hreflang": "dct:language",
+            "title": "rdfs:label",
+            "length": "dct:extent"
           },
           "@id": "prov:influencer",
           "@type": "@id"
         },
         "activity": {
           "@context": {
-            "Collection": "prov:Collection",
-            "InstantaneousEvent": "prov:InstantaneousEvent",
-            "Organization": "prov:Organization",
-            "Person": "prov:Person",
-            "Quotation": "prov:Quotation",
-            "Role": "prov:Role",
-            "value": "prov:value",
             "name": "rdfs:label"
           },
           "@id": "prov:activity",
@@ -289,14 +299,22 @@ Links to the schema:
         },
         "agent": {
           "@context": {
-            "name": "rdfs:label",
-            "Collection": "prov:Collection",
-            "InstantaneousEvent": "prov:InstantaneousEvent",
-            "Organization": "prov:Organization",
-            "Person": "prov:Person",
-            "Quotation": "prov:Quotation",
-            "Role": "prov:Role",
-            "value": "prov:value"
+            "href": {
+              "@type": "@id",
+              "@id": "oa:hasTarget"
+            },
+            "rel": {
+              "@context": {
+                "@base": "http://www.iana.org/assignments/relation/"
+              },
+              "@id": "http://www.iana.org/assignments/relation",
+              "@type": "@id"
+            },
+            "type": "dct:type",
+            "hreflang": "dct:language",
+            "title": "rdfs:label",
+            "length": "dct:extent",
+            "name": "rdfs:label"
           },
           "@id": "prov:agent",
           "@type": "@id"
@@ -311,44 +329,32 @@ Links to the schema:
     },
     "id": "@id",
     "provType": "@type",
-    "featureType": "@type",
-    "entityType": "@type",
-    "has_provenance": {
-      "@id": "dct:provenance",
+    "entityType": {
+      "@id": "prov:type",
       "@type": "@id"
     },
     "wasGeneratedBy": {
-      "@context": {
-        "Collection": "prov:Collection",
-        "InstantaneousEvent": "prov:InstantaneousEvent",
-        "Organization": "prov:Organization",
-        "Person": "prov:Person",
-        "Quotation": "prov:Quotation",
-        "Role": "prov:Role",
-        "value": "prov:value",
-        "agent": {
-          "@id": "prov:agent",
-          "@type": "@id"
-        },
-        "name": "rdfs:label"
-      },
       "@id": "prov:wasGeneratedBy",
       "@type": "@id"
     },
     "wasAttributedTo": {
       "@context": {
-        "name": "rdfs:label",
-        "Collection": "prov:Collection",
-        "InstantaneousEvent": "prov:InstantaneousEvent",
-        "Organization": "prov:Organization",
-        "Person": "prov:Person",
-        "Quotation": "prov:Quotation",
-        "Role": "prov:Role",
-        "value": "prov:value",
-        "agent": {
-          "@id": "prov:agent",
+        "href": {
+          "@type": "@id",
+          "@id": "oa:hasTarget"
+        },
+        "rel": {
+          "@context": {
+            "@base": "http://www.iana.org/assignments/relation/"
+          },
+          "@id": "http://www.iana.org/assignments/relation",
           "@type": "@id"
-        }
+        },
+        "type": "dct:type",
+        "hreflang": "dct:language",
+        "title": "rdfs:label",
+        "length": "dct:extent",
+        "name": "rdfs:label"
       },
       "@id": "prov:wasAttributedTo",
       "@type": "@id"
@@ -370,20 +376,6 @@ Links to the schema:
       "@type": "@id"
     },
     "wasInvalidatedBy": {
-      "@context": {
-        "Collection": "prov:Collection",
-        "InstantaneousEvent": "prov:InstantaneousEvent",
-        "Organization": "prov:Organization",
-        "Person": "prov:Person",
-        "Quotation": "prov:Quotation",
-        "Role": "prov:Role",
-        "value": "prov:value",
-        "agent": {
-          "@id": "prov:agent",
-          "@type": "@id"
-        },
-        "name": "rdfs:label"
-      },
       "@id": "prov:wasInvalidatedBy",
       "@type": "@id"
     },
@@ -393,27 +385,6 @@ Links to the schema:
     },
     "wasRevisionOf": {
       "@id": "prov:wasRevisionOf",
-      "@type": "@id"
-    },
-    "generatedAtTime": {
-      "@id": "prov:generatedAtTime",
-      "@type": "xsd:dateTime"
-    },
-    "invalidatedAtTime": {
-      "@id": "prov:invalidatedAtTime",
-      "@type": "xsd:dateTime"
-    },
-    "value": "schema:value",
-    "qualifiedPrimarySource": {
-      "@id": "prov:qualifiedPrimarySource",
-      "@type": "@id"
-    },
-    "qualifiedQuotation": {
-      "@id": "prov:qualifiedQuotation",
-      "@type": "@id"
-    },
-    "qualifiedRevision": {
-      "@id": "prov:qualifiedRevision",
       "@type": "@id"
     },
     "atLocation": {
@@ -440,6 +411,54 @@ Links to the schema:
       },
       "@id": "rdfs:seeAlso"
     },
+    "generatedAtTime": {
+      "@id": "prov:generatedAtTime",
+      "@type": "xsd:dateTime"
+    },
+    "invalidatedAtTime": {
+      "@id": "prov:invalidatedAtTime",
+      "@type": "xsd:dateTime"
+    },
+    "value": "schema:value",
+    "qualifiedPrimarySource": {
+      "@context": {
+        "hadActivity": {
+          "@context": {
+            "name": "rdfs:label"
+          },
+          "@id": "prov:hadActivity",
+          "@type": "@id"
+        }
+      },
+      "@id": "prov:qualifiedPrimarySource",
+      "@type": "@id"
+    },
+    "qualifiedQuotation": {
+      "@context": {
+        "hadActivity": {
+          "@context": {
+            "name": "rdfs:label"
+          },
+          "@id": "prov:hadActivity",
+          "@type": "@id"
+        }
+      },
+      "@id": "prov:qualifiedQuotation",
+      "@type": "@id"
+    },
+    "qualifiedRevision": {
+      "@context": {
+        "hadActivity": {
+          "@context": {
+            "name": "rdfs:label"
+          },
+          "@id": "prov:hadActivity",
+          "@type": "@id"
+        }
+      },
+      "@id": "prov:qualifiedRevision",
+      "@type": "@id"
+    },
     "qualifiedGeneration": {
       "@id": "prov:qualifiedGeneration",
       "@type": "@id"
@@ -449,6 +468,15 @@ Links to the schema:
       "@type": "@id"
     },
     "qualifiedDerivation": {
+      "@context": {
+        "hadActivity": {
+          "@context": {
+            "name": "rdfs:label"
+          },
+          "@id": "prov:hadActivity",
+          "@type": "@id"
+        }
+      },
       "@id": "prov:qualifiedDerivation",
       "@type": "@id"
     },
@@ -456,14 +484,7 @@ Links to the schema:
       "@context": {
         "agent": {
           "@context": {
-            "name": "rdfs:label",
-            "Collection": "prov:Collection",
-            "InstantaneousEvent": "prov:InstantaneousEvent",
-            "Organization": "prov:Organization",
-            "Person": "prov:Person",
-            "Quotation": "prov:Quotation",
-            "Role": "prov:Role",
-            "value": "prov:value"
+            "name": "rdfs:label"
           },
           "@id": "prov:agent",
           "@type": "@id"
@@ -472,8 +493,118 @@ Links to the schema:
       "@id": "prov:qualifiedAttribution",
       "@type": "@id"
     },
-    "activityType": "@type",
-    "agentType": "@type",
+    "activityType": {
+      "@id": "prov:type",
+      "@type": "@id"
+    },
+    "startedAtTime": {
+      "@id": "prov:startedAtTime",
+      "@type": "xsd:dateTime"
+    },
+    "endedAtTime": {
+      "@id": "prov:endedAtTime",
+      "@type": "xsd:dateTime"
+    },
+    "wasAssociatedWith": {
+      "@context": {
+        "href": {
+          "@type": "@id",
+          "@id": "oa:hasTarget"
+        },
+        "rel": {
+          "@context": {
+            "@base": "http://www.iana.org/assignments/relation/"
+          },
+          "@id": "http://www.iana.org/assignments/relation",
+          "@type": "@id"
+        },
+        "type": "dct:type",
+        "hreflang": "dct:language",
+        "title": "rdfs:label",
+        "length": "dct:extent",
+        "name": "rdfs:label"
+      },
+      "@id": "prov:wasAssociatedWith",
+      "@type": "@id"
+    },
+    "wasInformedBy": {
+      "@id": "prov:wasInformedBy",
+      "@type": "@id"
+    },
+    "used": {
+      "@id": "prov:used",
+      "@type": "@id"
+    },
+    "wasStartedBy": {
+      "@id": "prov:wasStartedBy",
+      "@type": "@id"
+    },
+    "wasEndedBy": {
+      "@id": "prov:wasEndedBy",
+      "@type": "@id"
+    },
+    "invalidated": {
+      "@id": "prov:invalidated",
+      "@type": "@id"
+    },
+    "generated": {
+      "@id": "prov:generated",
+      "@type": "@id"
+    },
+    "qualifiedUsage": {
+      "@id": "prov:qualifiedUsage",
+      "@type": "@id"
+    },
+    "qualifiedCommunication": {
+      "@id": "prov:qualifiedCommunication",
+      "@type": "@id"
+    },
+    "qualifiedStart": {
+      "@id": "prov:qualifiedStart",
+      "@type": "@id"
+    },
+    "qualifiedEnd": {
+      "@id": "prov:qualifiedEnd",
+      "@type": "@id"
+    },
+    "qualifiedAssociation": {
+      "@context": {
+        "agent": {
+          "@context": {
+            "name": "rdfs:label"
+          },
+          "@id": "prov:agent",
+          "@type": "@id"
+        }
+      },
+      "@id": "prov:qualifiedAssociation",
+      "@type": "@id"
+    },
+    "agentType": {
+      "@id": "prov:type",
+      "@type": "@id"
+    },
+    "actedOnBehalfOf": {
+      "@id": "prov:actedOnBehalfOf",
+      "@type": "@id"
+    },
+    "qualifiedDelegation": {
+      "@context": {
+        "agent": {
+          "@id": "prov:agent",
+          "@type": "@id"
+        },
+        "hadActivity": {
+          "@context": {
+            "name": "rdfs:label"
+          },
+          "@id": "prov:hadActivity",
+          "@type": "@id"
+        }
+      },
+      "@id": "prov:qualifiedDelegation",
+      "@type": "@id"
+    },
     "Activity": "prov:Activity",
     "ActivityInfluence": "prov:ActivityInfluence",
     "Agent": "prov:Agent",
@@ -528,14 +659,6 @@ Links to the schema:
       "@id": "prov:atTime",
       "@type": "xsd:dateTime"
     },
-    "endedAtTime": {
-      "@id": "prov:endedAtTime",
-      "@type": "xsd:dateTime"
-    },
-    "startedAtTime": {
-      "@id": "prov:startedAtTime",
-      "@type": "xsd:dateTime"
-    },
     "provenanceUriTemplate": "prov:provenanceUriTemplate",
     "pairKey": {
       "@id": "prov:pairKey",
@@ -545,20 +668,12 @@ Links to the schema:
       "@id": "prov:removedKey",
       "@type": "rdfs:Literal"
     },
-    "actedOnBehalfOf": {
-      "@id": "prov:actedOnBehalfOf",
-      "@type": "@id"
-    },
     "agent": {
       "@id": "schema:agent",
       "@type": "@id"
     },
     "entity": {
       "@id": "prov:entity",
-      "@type": "@id"
-    },
-    "generated": {
-      "@id": "prov:generated",
       "@type": "@id"
     },
     "hadActivity": {
@@ -591,83 +706,6 @@ Links to the schema:
     },
     "influencer": {
       "@id": "prov:influencer",
-      "@type": "@id"
-    },
-    "invalidated": {
-      "@id": "prov:invalidated",
-      "@type": "@id"
-    },
-    "qualifiedAssociation": {
-      "@id": "prov:qualifiedAssociation",
-      "@type": "@id",
-      "@context": {
-        "agent": {
-          "@context": {
-            "name": "rdfs:label"
-          },
-          "@id": "prov:agent",
-          "@type": "@id"
-        }
-      }
-    },
-    "qualifiedCommunication": {
-      "@id": "prov:qualifiedCommunication",
-      "@type": "@id"
-    },
-    "qualifiedDelegation": {
-      "@id": "prov:qualifiedDelegation",
-      "@type": "@id",
-      "@context": {
-        "agent": {
-          "@id": "prov:agent",
-          "@type": "@id"
-        }
-      }
-    },
-    "qualifiedEnd": {
-      "@id": "prov:qualifiedEnd",
-      "@type": "@id"
-    },
-    "qualifiedStart": {
-      "@id": "prov:qualifiedStart",
-      "@type": "@id"
-    },
-    "qualifiedUsage": {
-      "@id": "prov:qualifiedUsage",
-      "@type": "@id"
-    },
-    "used": {
-      "@id": "prov:used",
-      "@type": "@id"
-    },
-    "wasAssociatedWith": {
-      "@id": "prov:wasAssociatedWith",
-      "@type": "@id",
-      "@context": {
-        "name": "rdfs:label",
-        "Collection": "prov:Collection",
-        "InstantaneousEvent": "prov:InstantaneousEvent",
-        "Organization": "prov:Organization",
-        "Person": "prov:Person",
-        "Quotation": "prov:Quotation",
-        "Role": "prov:Role",
-        "value": "prov:value",
-        "agent": {
-          "@id": "prov:agent",
-          "@type": "@id"
-        }
-      }
-    },
-    "wasEndedBy": {
-      "@id": "prov:wasEndedBy",
-      "@type": "@id"
-    },
-    "wasInformedBy": {
-      "@id": "prov:wasInformedBy",
-      "@type": "@id"
-    },
-    "wasStartedBy": {
-      "@id": "prov:wasStartedBy",
       "@type": "@id"
     },
     "has_anchor": {
@@ -724,6 +762,10 @@ Links to the schema:
     },
     "mentionOf": {
       "@id": "prov:mentionOf",
+      "@type": "@id"
+    },
+    "influenceType": {
+      "@id": "prov:type",
       "@type": "@id"
     },
     "importedFrom": "pav:importedFrom",

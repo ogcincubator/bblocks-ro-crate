@@ -161,10 +161,10 @@ Adapted from [WorkflowHub workflow 49](https://workflowhub.eu/workflows/49), a G
 @prefix schema1: <http://schema.org/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-[] schema1:creator [ schema1:name "Yvan Le Bras" ;
-            schema1:url "https://workflowhub.eu/people/51" ],
-        [ schema1:name "Coline Royaux" ;
-            schema1:url "https://workflowhub.eu/people/52" ] ;
+[] schema1:creator [ schema1:name "Coline Royaux" ;
+            schema1:url "https://workflowhub.eu/people/52" ],
+        [ schema1:name "Yvan Le Bras" ;
+            schema1:url "https://workflowhub.eu/people/51" ] ;
     schema1:dateCreated "2020-07-24" ;
     schema1:dateModified "2020-07-24" ;
     schema1:description "Galaxy-E (ecology.usegalaxy.eu) workflow to calculate species presence / absence, community metrics and compute generalized linear models to identify effects and significativity of these effects on biodiversity." ;
@@ -701,6 +701,11 @@ x-jsonld-extra-terms:
 x-jsonld-prefixes:
   bioschemas: https://bioschemas.org/terms/
   schema: http://schema.org/
+x-bblocks-metadata:
+  itemIdentifier: ogc.researchobject.ro-crate.bioschemas.computational-workflow
+  register: https://ogcincubator.github.io/bblocks-ro-crate/build/register.json
+  version: 1.0.0
+  dateOfLastChange: '2026-08-12'
 
 ```
 

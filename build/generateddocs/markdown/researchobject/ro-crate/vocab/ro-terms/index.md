@@ -18,6 +18,11 @@ description: 'Unconstrained carrier schema: this block''s content is its JSON-LD
 type: object
 x-jsonld-extra-terms:
   localPath: https://w3id.org/ro/terms#localPath
+x-bblocks-metadata:
+  itemIdentifier: ogc.researchobject.ro-crate.vocab.ro-terms
+  register: https://ogcincubator.github.io/bblocks-ro-crate/build/register.json
+  version: 1.0.0
+  dateOfLastChange: '2026-08-12'
 
 ```
 
